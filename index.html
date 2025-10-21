@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barbie Review</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h2 class="logo">Barbie Review</h2>
+    <nav class="navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#gallery">Gallery</a>
+      <button class="btnLogin-popup">Login</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="content">
+      <h1>Welcome to Barbie World 💖</h1>
+      <p>เว็บไซต์ภาพยนตร์ Barbie ที่รวมทุกความสนุก สีชมพู และแรงบันดาลใจของสาวยุคใหม่!</p>
+      <a href="#reviews" class="btn-main">ดูเรื่องย่อ</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>เกี่ยวกับภาพยนตร์ Barbie</h2>
+    <p>
+      Barbie เป็นภาพยนตร์แนวแฟนตาซีคอมเมดี้ที่กำกับโดย Greta Gerwig เล่าเรื่องของบาร์บี้ที่เริ่มตั้งคำถามกับโลกที่สมบูรณ์แบบของเธอ
+      จึงออกเดินทางสู่โลกแห่งความจริงเพื่อค้นหาความหมายของการเป็น "ตัวของตัวเอง"
+    </p>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="reviews">
+    <h2>เรื่องย่อ</h2>
+    <div class="review-list">
+      <div class="review">
+        <img src="thumbelina.jpg" alt="Barbie Thumbelina" />
+        <h3>Thumbelina</h3>
+        <p>หญิงสาวตัวจิ๋วถือกำเนิดจากดอกไม้ ต้องผจญภัยกับสัตว์ต่างๆ และได้พบเจ้าชายนางฟ้าในที่สุด</p>
+      </div>
+
+      <div class="review">
+        <img src="A Fairy secret.jpg" alt="Barbie Fairy Secret" />
+        <h3>A Fairy Secret</h3>
+        <p>บาร์บี้และราเควลต้องร่วมมือกันช่วยเคนจากอาณาจักรนางฟ้า ค้นพบพลังแห่งมิตรภาพแท้จริง</p>
+      </div>
+
+      <div class="review">
+        <img src="A Mermaid Tale.jpg" alt="Barbie Mermaid Tale" />
+        <h3>A Mermaid Tale</h3>
+        <p>เมอร์ลิอาห์ นักโต้คลื่นสาวจากมาลิบูค้นพบความลับว่าเธอคือลูกครึ่งนางเงือก ต้องช่วยแม่ผู้เป็นราชินีแห่งท้องทะเล</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="gallery">
+    <h2>Barbie</h2>
+    <div class="grid">
+      <img src="pauper.jpg" alt="" />
+      <img src="Barbie_Rapunzel.jpg" alt="" />
+      <img src="12.jpg" alt="" />
+      <img src="Princess.jpg" alt="" />
+    </div>
+  </section>
+
+  <!-- Login Popup -->
+  <div class="wrapper">
+    <span class="icon-close"><ion-icon name="close"></ion-icon></span>
+    <div class="form-box login">
+      <h2>Login</h2>
+      <form action="#" onsubmit="return fakeLogin(event)">
+        <div class="input-box">
+          <span class="icon"><ion-icon name="mail-unread-outline"></ion-icon></span>
+          <input type="email" id="email" required />
+          <label>Email</label>
+        </div>
+        <div class="input-box">
+          <span class="icon"><ion-icon name="lock-closed-outline"></ion-icon></span>
+          <input type="password" id="password" required />
+          <label>Password</label>
+        </div>
+        <button type="submit" class="btn">Login</button>
+        <p id="loginMsg" class="msg"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- User Info Section (จะแสดงอัตโนมัติหลังล็อกอิน) -->
+  <section id="userData"></section>
+
+  <footer>
+    <p>© 2025 Barbie Review</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
